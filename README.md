@@ -1,5 +1,5 @@
 # 💫 About Me:
-DevSecOps / Cloud Infrastructure Engineer based in Pakistan. I design and operate cloud infrastructure and deployment pipelines for a living — Terraform/Terragrunt on AWS, containerized and plain-EC2 release strategies, and CI/CD across GitHub Actions and self-hosted GitLab runners.
+DevSecOps / Cloud Infrastructure Engineer based in Pakistan. I design and operate cloud infrastructure and deployment pipelines for a living — Terraform/Terragrunt on AWS, EKS and plain-EC2 release strategies, GitOps with ArgoCD, and CI/CD across GitHub Actions, Jenkins, and self-hosted GitLab runners.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamhash)
@@ -13,6 +13,7 @@ Sanitized, generalized versions of production infrastructure I've built in my ca
 - 🔁 **[ec2-terraform-deployment](https://github.com/Kamrank47/ec2-terraform-deployment)** — cost-optimized EC2 + Auto Scaling + CodeDeploy blue/green releases, self-hosted Prometheus/Loki/Grafana monitoring, GitHub OIDC (keyless) CI/CD
 - 🅰️ **[gitlab-cicd-dotnet-angular-pipelines](https://github.com/Kamrank47/gitlab-cicd-dotnet-angular-pipelines)** — self-hosted GitLab CI/CD: .NET on Windows/IIS with scripted backup + health-checked rollout, Angular on Cloudflare Pages with a SonarQube quality gate
 - ▲ **[github-actions-vercel-ec2-pipelines](https://github.com/Kamrank47/github-actions-vercel-ec2-pipelines)** — Next.js on Vercel, NestJS on EC2 with a hand-rolled Nginx blue/green swap and automatic rollback, PlanetScale schema-diff-on-PR database branching
+- ☸️ **[eks-jenkins-argocd-deployment](https://github.com/Kamrank47/eks-jenkins-argocd-deployment)** — hardened multi-env EKS platform: Terragrunt modules with KMS-encrypted secrets and IMDSv2, Kustomize base/overlays, ArgoCD GitOps sync, Jenkins pipelines with IaC/image scanning and Argo Rollouts blue-green
 
 ## 💻 Tech Stack:
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -21,6 +22,8 @@ Sanitized, generalized versions of production infrastructure I've built in my ca
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/jenkins-%23D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/argo%20cd-%23EF7B4D.svg?style=for-the-badge&logo=argo&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
